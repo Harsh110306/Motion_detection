@@ -1,1 +1,1 @@
-Motion detection system using opencv for detection and winsound for beep sound when motion is detected.
+A real-time motion detection system that uses OpenCV for video processing and Winsound for audio alerts.
